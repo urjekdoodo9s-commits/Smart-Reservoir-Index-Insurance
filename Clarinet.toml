@@ -1,13 +1,17 @@
 [project]
 name = "Smart-Reservoir-Index-Insurance"
-description = ""
+description = "Coverage for irrigation users based on reservoir storage indices."
 authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.storage-oracle]
+path = "contracts/storage-oracle.clar"
+epoch = "latest"
+
+[contracts.deficit-payouts]
+path = "contracts/deficit-payouts.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
